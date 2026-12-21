@@ -25,9 +25,7 @@ SmartClassroom.ino
 Project Documentation
 
 - System architecture diagram
-- Block diagram
 - Circuit diagram
-- Hardware photographs
 - Blynk application screenshots
 
 Applications
